@@ -1,3 +1,0 @@
-## Quick Links
-* [Home](https://github.com/PyrusXross/SRPG-Studio-Hub/wiki)
-* [Useful Links](https://github.com/PyrusXross/SRPG-Studio-Hub/wiki/Useful-Links)
