@@ -1,4 +1,3 @@
-# Useful Links
 Below are a list of links to help you get started.
 The official SRPG Studio site can easily be traversed using Google Translate.
 
